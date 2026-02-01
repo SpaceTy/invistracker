@@ -1,0 +1,22 @@
+{
+	"display": {
+		"title": "Find Invisible",
+		"description": "Use /trigger findinvis to detect nearby invisible players",
+		"icon": {
+			"id": "minecraft:potion",
+			"components": {
+				"minecraft:potion_contents": {
+					"potion": "minecraft:invisibility"
+				}
+			}
+		},
+		"show_toast": false,
+		"announce_to_chat": false
+	},
+	"parent": "global:name",
+	"criteria": {
+		"tick": {
+			"trigger": "minecraft:tick"
+		}
+	}
+}
